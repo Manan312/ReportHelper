@@ -1,0 +1,34 @@
+.server-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;     /* Left & Right equal */
+  grid-template-rows: auto 250px;     /* Bottom fixed height */
+  gap: 20px;                          /* spacing between sections */
+  height: 100vh;
+  padding: 20px;
+  background: #0f172a;                /* dark background */
+}
+
+/* Left & Right panels */
+.left {
+  grid-column: 1 / 2;
+}
+
+.right {
+  grid-column: 2 / 3;
+}
+
+/* Bottom panel */
+.bottom {
+  grid-column: 1 / 3;                 /* full width */
+}
+
+/* Common panel styling */
+.panel {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  padding: 16px;
+  color: #e5e7eb;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  overflow: auto;
+}

@@ -1,0 +1,84 @@
+######################################
+# General
+######################################
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.bak
+*.old
+*.orig
+
+######################################
+# Node / React (Vite + TSX)
+######################################
+reporthelper-ui/node_modules/
+reporthelper-ui/dist/
+reporthelper-ui/build/
+reporthelper-ui/.env
+reporthelper-ui/.env.*
+reporthelper-ui/npm-debug.log*
+reporthelper-ui/yarn-error.log*
+reporthelper-ui/.vite/
+reporthelper-ui/.eslintcache
+
+######################################
+# Vite / TS Build Cache
+######################################
+.vite/
+*.tsbuildinfo
+
+######################################
+# .NET (ALL projects: API + Class Libs)
+######################################
+**/bin/
+**/obj/
+
+######################################
+# .NET User / IDE Files
+######################################
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+######################################
+# Visual Studio / VS Code / Rider
+######################################
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+.idea/
+*.code-workspace
+
+######################################
+# ASP.NET Core Secrets
+######################################
+**/appsettings.Development.json
+**/appsettings.Local.json
+**/secrets.json
+
+######################################
+# Certificates & Security
+######################################
+*.pfx
+*.cer
+*.crt
+*.key
+
+######################################
+# Publish / Build Artifacts
+######################################
+publish/
+artifacts/
+*.zip
+
+######################################
+# Test / Coverage
+######################################
+TestResults/
+coverage/
